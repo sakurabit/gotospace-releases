@@ -3,12 +3,12 @@
     "branch": "codex/flight-contracts-career",
     "name": "codex-flight-contracts-career-d79c2d29f2",
     "version": "1.0.1",
-    "build": "291",
-    "sha": "dcaa49bfa09c95d3ed279470ebf535bf7d6018c8",
-    "size": 95242491,
-    "notes": "Mission Control flight deck with illustrated programs, recovery-site briefings and an active mission HUD from countdown to landing.",
-    "date": "2026-11-29T10:38:11+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/6c86c808bd09ceb8eeaba7317c8deed847ec17a4/channels/codex-flight-contracts-career-d79c2d29f2/GoToSpace.ipa",
+    "build": "292",
+    "sha": "88600ad6917bab4986af08f8524f926c27cb473b",
+    "size": 95248820,
+    "notes": "Aligned mission tiles and buttons, fixed the launch pad Missions button background, and clarified landing objectives and mission records.",
+    "date": "2026-11-29T11:53:08+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/f469344ce004bea1337918417eaad4a1bf682760/channels/codex-flight-contracts-career-d79c2d29f2/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/codex-flight-contracts-career-d79c2d29f2/manifest.plist"
   }
 ]
