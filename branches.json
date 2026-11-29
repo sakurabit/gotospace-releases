@@ -3,12 +3,12 @@
     "branch": "codex/flight-contracts-career",
     "name": "codex-flight-contracts-career-d79c2d29f2",
     "version": "1.0.1",
-    "build": "297",
-    "sha": "f0893b2161b5093d6f8e0194bae9f56ab5baf901",
-    "size": 95261508,
-    "notes": "Distinct sea, booster, school and launch contracts. Timed satellite delivery, fuel margins, and return to the right briefing after each attempt.",
-    "date": "2026-11-29T12:21:52+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/3fd2ae399cee9aa6b3ecb602f87ed453715419ab/channels/codex-flight-contracts-career-d79c2d29f2/GoToSpace.ipa",
+    "build": "298",
+    "sha": "42145b2ad5b248af48a6e55207c09ec7fe4f840d",
+    "size": 95268461,
+    "notes": "Fly a CubeSat trio or a space telescope alongside the communications satellite. Mission briefings identify your cargo, and the tracking camera shows each payload deploying in Classic and Photo.",
+    "date": "2026-11-29T13:10:57+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/27fc1dcbd9f2b545f16650c4c8d715dc04065d9d/channels/codex-flight-contracts-career-d79c2d29f2/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/codex-flight-contracts-career-d79c2d29f2/manifest.plist"
   }
 ]
