@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/sakurabit/gotospace-releases/633316544ace3d83ef708f31389aa19cf5c4908e/channels/codex-flight-contracts-career-d79c2d29f2/GoToSpace.ipa</string>
+					<string>https://raw.githubusercontent.com/sakurabit/gotospace-releases/3f4260ace93bad8e9b84c43d1f7e47916340f300/channels/codex-flight-contracts-career-d79c2d29f2/GoToSpace.ipa</string>
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -19,7 +19,7 @@
 				<key>bundle-identifier</key>
 				<string>com.sakurabit.gotospace.codex-flight-contracts-career-d79c2d29f2</string>
 				<key>bundle-version</key>
-				<string>300</string>
+				<string>301</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>
