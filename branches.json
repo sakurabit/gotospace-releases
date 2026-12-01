@@ -3,12 +3,12 @@
     "branch": "codex/flight-contracts-career",
     "name": "codex-flight-contracts-career-d79c2d29f2",
     "version": "1.0.1",
-    "build": "301",
-    "sha": "ba3eb7e841f9a482362ae78890bddbe3d2f627f6",
-    "size": 95321495,
-    "notes": "Stable valley horizons during ascent, clearer grounded crews and vehicles, earlier tutorial thumb release, and persistent wear for returning boosters.",
-    "date": "2026-12-01T03:43:12+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/3f4260ace93bad8e9b84c43d1f7e47916340f300/channels/codex-flight-contracts-career-d79c2d29f2/GoToSpace.ipa",
+    "build": "302",
+    "sha": "b7109820377f14e6bc4608754d31965797f64f0b",
+    "size": 95321871,
+    "notes": "Opaque crew helmets, a cylindrical fuel tanker on its chassis, and flight-worn boosters without the orange service stripes in Classic and Photo.",
+    "date": "2026-12-01T03:53:38+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/996f2fe71ff2789307664bc538487138dccb26e8/channels/codex-flight-contracts-career-d79c2d29f2/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/codex-flight-contracts-career-d79c2d29f2/manifest.plist"
   }
 ]
