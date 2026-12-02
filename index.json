@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-334-f711c63",
+    "version": "1.0.1",
+    "build": "334",
+    "sha": "f711c63",
+    "notes": "Launch clouds no longer pop dark in a single frame at liftoff",
+    "date": "2026-12-02T16:17:18+00:00",
+    "size": 95380183,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-334-f711c63/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-334-f711c63/manifest.plist"
+  },
+  {
     "name": "1.0.1-333-df183b0",
     "version": "1.0.1",
     "build": "333",
@@ -42,16 +53,5 @@
     "size": 95379281,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-328-5472ab6/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-328-5472ab6/manifest.plist"
-  },
-  {
-    "name": "1.0.1-290-1761c79",
-    "version": "1.0.1",
-    "build": "290",
-    "sha": "1761c79",
-    "notes": "Practice counts only after you right the rocket; no opening gust; dev toggle Practice every launch.",
-    "date": "2026-11-28T13:37:29+00:00",
-    "size": 95091391,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-290-1761c79/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-290-1761c79/manifest.plist"
   }
 ]
