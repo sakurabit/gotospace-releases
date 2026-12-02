@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-329-6cd505a",
+    "version": "1.0.1",
+    "build": "329",
+    "sha": "6cd505a",
+    "notes": "Launch fire glow now carries up through the steam clouds, not only at the bottom",
+    "date": "2026-12-02T08:57:58+00:00",
+    "size": 95379321,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-329-6cd505a/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-329-6cd505a/manifest.plist"
+  },
+  {
     "name": "1.0.1-328-5472ab6",
     "version": "1.0.1",
     "build": "328",
@@ -42,16 +53,5 @@
     "size": 95089528,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-288-d3f63d1/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-288-d3f63d1/manifest.plist"
-  },
-  {
-    "name": "1.0.1-287-4e035a1",
-    "version": "1.0.1",
-    "build": "287",
-    "sha": "4e035a1",
-    "notes": "Practice needs 5 straight seconds in a row; a side gust knocks the rocket off balance at the start.",
-    "date": "2026-11-28T12:01:09+00:00",
-    "size": 95089599,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-287-4e035a1/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-287-4e035a1/manifest.plist"
   }
 ]
