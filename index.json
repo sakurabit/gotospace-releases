@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-330-131f8d0",
+    "version": "1.0.1",
+    "build": "330",
+    "sha": "131f8d0",
+    "notes": "Fire glow strongest under the rocket, with orange patches among white and grey clouds",
+    "date": "2026-12-02T09:08:40+00:00",
+    "size": 95379404,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-330-131f8d0/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-330-131f8d0/manifest.plist"
+  },
+  {
     "name": "1.0.1-329-6cd505a",
     "version": "1.0.1",
     "build": "329",
@@ -42,16 +53,5 @@
     "size": 95090695,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-289-f58bc20/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-289-f58bc20/manifest.plist"
-  },
-  {
-    "name": "1.0.1-288-d3f63d1",
-    "version": "1.0.1",
-    "build": "288",
-    "sha": "d3f63d1",
-    "notes": "Practice bar moves whenever the rocket is straight, thumb down or not.",
-    "date": "2026-11-28T13:05:26+00:00",
-    "size": 95089528,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-288-d3f63d1/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-288-d3f63d1/manifest.plist"
   }
 ]
