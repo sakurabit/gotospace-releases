@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-328-5472ab6",
+    "version": "1.0.1",
+    "build": "328",
+    "sha": "5472ab6",
+    "notes": "Regular build with flight contracts, booster career, Duo controls and independent landing-leg compression.",
+    "date": "2026-12-02T08:16:26+00:00",
+    "size": 95379281,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-328-5472ab6/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-328-5472ab6/manifest.plist"
+  },
+  {
     "name": "1.0.1-290-1761c79",
     "version": "1.0.1",
     "build": "290",
@@ -42,16 +53,5 @@
     "size": 95089599,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-287-4e035a1/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-287-4e035a1/manifest.plist"
-  },
-  {
-    "name": "1.0.1-286-6ef8918",
-    "version": "1.0.1",
-    "build": "286",
-    "sha": "6ef8918",
-    "notes": "Practice bar moves only while the rocket is straight; the pad comes ~1.5 s after it fills.",
-    "date": "2026-11-28T10:37:46+00:00",
-    "size": 95089478,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-286-6ef8918/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-286-6ef8918/manifest.plist"
   }
 ]
