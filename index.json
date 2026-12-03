@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-336-dd23af7",
+    "version": "1.0.1",
+    "build": "336",
+    "sha": "dd23af7",
+    "notes": "Thruster gas as fine fast particles; quiet off-path hint on the climb; RE-ENTRY off the timeline; no line under Mission Accomplished",
+    "date": "2026-12-03T02:07:43+00:00",
+    "size": 95385808,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-336-dd23af7/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-336-dd23af7/manifest.plist"
+  },
+  {
     "name": "1.0.1-335-cc7ff63",
     "version": "1.0.1",
     "build": "335",
@@ -42,16 +53,5 @@
     "size": 95379404,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-330-131f8d0/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-330-131f8d0/manifest.plist"
-  },
-  {
-    "name": "1.0.1-329-6cd505a",
-    "version": "1.0.1",
-    "build": "329",
-    "sha": "6cd505a",
-    "notes": "Launch fire glow now carries up through the steam clouds, not only at the bottom",
-    "date": "2026-12-02T08:57:58+00:00",
-    "size": 95379321,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-329-6cd505a/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-329-6cd505a/manifest.plist"
   }
 ]
