@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-339-0d6178a",
+    "version": "1.0.1",
+    "build": "339",
+    "sha": "0d6178a",
+    "notes": "Landing burn like the real thing: orange flame, fire on the pad, salmon dust that lingers",
+    "date": "2026-12-03T02:40:35+00:00",
+    "size": 95390334,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-339-0d6178a/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-339-0d6178a/manifest.plist"
+  },
+  {
     "name": "1.0.1-337-e3ad703",
     "version": "1.0.1",
     "build": "337",
@@ -42,16 +53,5 @@
     "size": 95380183,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-334-f711c63/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-334-f711c63/manifest.plist"
-  },
-  {
-    "name": "1.0.1-333-df183b0",
-    "version": "1.0.1",
-    "build": "333",
-    "sha": "df183b0",
-    "notes": "Softer Classic Earth; landing score placed clear of the booster and below the drone ship on short landscape displays",
-    "date": "2026-12-02T09:54:45+00:00",
-    "size": 95380326,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-333-df183b0/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-333-df183b0/manifest.plist"
   }
 ]
