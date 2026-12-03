@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-349-6e5bd16",
+    "version": "1.0.0",
+    "build": "349",
+    "sha": "6e5bd16",
+    "notes": "Smoke steps down by itself on phones that drop frames at liftoff (remembered per phone). The level you pick in Mission Control now also applies to flights from the pad and stays.",
+    "date": "2026-12-03T10:01:17+00:00",
+    "size": 95403409,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-349-6e5bd16/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-349-6e5bd16/manifest.plist"
+  },
+  {
     "name": "1.0.0-348-34f659c",
     "version": "1.0.0",
     "build": "348",
@@ -42,16 +53,5 @@
     "size": 95394725,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-343-f49f171/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-343-f49f171/manifest.plist"
-  },
-  {
-    "name": "1.0.1-342-7a7bbd5",
-    "version": "1.0.1",
-    "build": "342",
-    "sha": "7a7bbd5",
-    "notes": "End card says what happened to the booster: its run of landings, or lost and the next one rolls out",
-    "date": "2026-12-03T03:55:45+00:00",
-    "size": 95394558,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-342-7a7bbd5/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-342-7a7bbd5/manifest.plist"
   }
 ]
