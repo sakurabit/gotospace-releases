@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-342-7a7bbd5",
+    "version": "1.0.1",
+    "build": "342",
+    "sha": "7a7bbd5",
+    "notes": "End card says what happened to the booster: its run of landings, or lost and the next one rolls out",
+    "date": "2026-12-03T03:55:45+00:00",
+    "size": 95394558,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-342-7a7bbd5/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-342-7a7bbd5/manifest.plist"
+  },
+  {
     "name": "1.0.1-341-1daee05",
     "version": "1.0.1",
     "build": "341",
@@ -42,16 +53,5 @@
     "size": 95385903,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-337-e3ad703/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-337-e3ad703/manifest.plist"
-  },
-  {
-    "name": "1.0.1-336-dd23af7",
-    "version": "1.0.1",
-    "build": "336",
-    "sha": "dd23af7",
-    "notes": "Thruster gas as fine fast particles; quiet off-path hint on the climb; RE-ENTRY off the timeline; no line under Mission Accomplished",
-    "date": "2026-12-03T02:07:43+00:00",
-    "size": 95385808,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-336-dd23af7/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-336-dd23af7/manifest.plist"
   }
 ]
