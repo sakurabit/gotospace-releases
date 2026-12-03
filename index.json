@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-350-0a24ec4",
+    "version": "1.0.0",
+    "build": "350",
+    "sha": "0a24ec4",
+    "notes": "Missions flown from liftoff now have their own board (titled with the mission). Share is a gold button on the result card. The rocket now hides the dashed guide line.",
+    "date": "2026-12-03T10:41:51+00:00",
+    "size": 95417378,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-350-0a24ec4/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-350-0a24ec4/manifest.plist"
+  },
+  {
     "name": "1.0.0-349-6e5bd16",
     "version": "1.0.0",
     "build": "349",
@@ -42,16 +53,5 @@
     "size": 95397620,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-345-e0db65f/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-345-e0db65f/manifest.plist"
-  },
-  {
-    "name": "1.0.1-343-f49f171",
-    "version": "1.0.1",
-    "build": "343",
-    "sha": "f49f171",
-    "notes": "Thruster cone as one smooth gradient",
-    "date": "2026-12-03T04:14:20+00:00",
-    "size": 95394725,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-343-f49f171/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-343-f49f171/manifest.plist"
   }
 ]
