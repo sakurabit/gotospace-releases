@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-337-e3ad703",
+    "version": "1.0.1",
+    "build": "337",
+    "sha": "e3ad703",
+    "notes": "Thruster gas as one white-to-clear cone",
+    "date": "2026-12-03T02:17:20+00:00",
+    "size": 95385903,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-337-e3ad703/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-337-e3ad703/manifest.plist"
+  },
+  {
     "name": "1.0.1-336-dd23af7",
     "version": "1.0.1",
     "build": "336",
@@ -42,16 +53,5 @@
     "size": 95380326,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-333-df183b0/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-333-df183b0/manifest.plist"
-  },
-  {
-    "name": "1.0.1-330-131f8d0",
-    "version": "1.0.1",
-    "build": "330",
-    "sha": "131f8d0",
-    "notes": "Fire glow strongest under the rocket, with orange patches among white and grey clouds",
-    "date": "2026-12-02T09:08:40+00:00",
-    "size": 95379404,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-330-131f8d0/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-330-131f8d0/manifest.plist"
   }
 ]
