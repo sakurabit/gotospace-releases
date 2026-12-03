@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-348-34f659c",
+    "version": "1.0.0",
+    "build": "348",
+    "sha": "34f659c",
+    "notes": "Vibration button on the start page (next to Classic/Real) turns all haptics off. The crash card no longer hangs over the start page after you retry. Not now on the board card is easier to tap.",
+    "date": "2026-12-03T08:32:37+00:00",
+    "size": 95401864,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-348-34f659c/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-348-34f659c/manifest.plist"
+  },
+  {
     "name": "1.0.0-347-3b9ee57",
     "version": "1.0.0",
     "build": "347",
@@ -42,16 +53,5 @@
     "size": 95394558,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-342-7a7bbd5/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-342-7a7bbd5/manifest.plist"
-  },
-  {
-    "name": "1.0.1-341-1daee05",
-    "version": "1.0.1",
-    "build": "341",
-    "sha": "1daee05",
-    "notes": "A crash loses the booster: My Booster counts boosters lost and landings in a row",
-    "date": "2026-12-03T03:42:57+00:00",
-    "size": 95392650,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-341-1daee05/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-341-1daee05/manifest.plist"
   }
 ]
