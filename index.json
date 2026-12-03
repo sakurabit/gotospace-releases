@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-343-f49f171",
+    "version": "1.0.1",
+    "build": "343",
+    "sha": "f49f171",
+    "notes": "Thruster cone as one smooth gradient",
+    "date": "2026-12-03T04:14:20+00:00",
+    "size": 95394725,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-343-f49f171/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-343-f49f171/manifest.plist"
+  },
+  {
     "name": "1.0.1-342-7a7bbd5",
     "version": "1.0.1",
     "build": "342",
@@ -42,16 +53,5 @@
     "size": 95390334,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-339-0d6178a/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-339-0d6178a/manifest.plist"
-  },
-  {
-    "name": "1.0.1-337-e3ad703",
-    "version": "1.0.1",
-    "build": "337",
-    "sha": "e3ad703",
-    "notes": "Thruster gas as one white-to-clear cone",
-    "date": "2026-12-03T02:17:20+00:00",
-    "size": 95385903,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-337-e3ad703/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-337-e3ad703/manifest.plist"
   }
 ]
