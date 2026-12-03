@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-345-e0db65f",
+    "version": "1.0.1",
+    "build": "345",
+    "sha": "e0db65f",
+    "notes": "Asks for an App Store rating after a landing (first landing, then at most every 5 landings and 30 days)",
+    "date": "2026-12-03T05:31:35+00:00",
+    "size": 95397620,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-345-e0db65f/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-345-e0db65f/manifest.plist"
+  },
+  {
     "name": "1.0.1-343-f49f171",
     "version": "1.0.1",
     "build": "343",
@@ -42,16 +53,5 @@
     "size": 95390944,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-340-2721d43/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-340-2721d43/manifest.plist"
-  },
-  {
-    "name": "1.0.1-339-0d6178a",
-    "version": "1.0.1",
-    "build": "339",
-    "sha": "0d6178a",
-    "notes": "Landing burn like the real thing: orange flame, fire on the pad, salmon dust that lingers",
-    "date": "2026-12-03T02:40:35+00:00",
-    "size": 95390334,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-339-0d6178a/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-339-0d6178a/manifest.plist"
   }
 ]
