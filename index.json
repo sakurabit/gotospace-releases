@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-341-1daee05",
+    "version": "1.0.1",
+    "build": "341",
+    "sha": "1daee05",
+    "notes": "A crash loses the booster: My Booster counts boosters lost and landings in a row",
+    "date": "2026-12-03T03:42:57+00:00",
+    "size": 95392650,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-341-1daee05/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-341-1daee05/manifest.plist"
+  },
+  {
     "name": "1.0.1-340-2721d43",
     "version": "1.0.1",
     "build": "340",
@@ -42,16 +53,5 @@
     "size": 95385808,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-336-dd23af7/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-336-dd23af7/manifest.plist"
-  },
-  {
-    "name": "1.0.1-335-cc7ff63",
-    "version": "1.0.1",
-    "build": "335",
-    "sha": "cc7ff63",
-    "notes": "Start page fits every phone: best score on the trophy, Missions next to LAUNCH",
-    "date": "2026-12-03T01:48:23+00:00",
-    "size": 95383450,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-335-cc7ff63/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-335-cc7ff63/manifest.plist"
   }
 ]
