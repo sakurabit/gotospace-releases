@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-340-2721d43",
+    "version": "1.0.1",
+    "build": "340",
+    "sha": "2721d43",
+    "notes": "Landing dust rolls over the standing booster a little after touchdown",
+    "date": "2026-12-03T03:20:25+00:00",
+    "size": 95390944,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-340-2721d43/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-340-2721d43/manifest.plist"
+  },
+  {
     "name": "1.0.1-339-0d6178a",
     "version": "1.0.1",
     "build": "339",
@@ -42,16 +53,5 @@
     "size": 95383450,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-335-cc7ff63/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-335-cc7ff63/manifest.plist"
-  },
-  {
-    "name": "1.0.1-334-f711c63",
-    "version": "1.0.1",
-    "build": "334",
-    "sha": "f711c63",
-    "notes": "Launch clouds no longer pop dark in a single frame at liftoff",
-    "date": "2026-12-02T16:17:18+00:00",
-    "size": 95380183,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-334-f711c63/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-334-f711c63/manifest.plist"
   }
 ]
