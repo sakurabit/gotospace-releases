@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-335-cc7ff63",
+    "version": "1.0.1",
+    "build": "335",
+    "sha": "cc7ff63",
+    "notes": "Start page fits every phone: best score on the trophy, Missions next to LAUNCH",
+    "date": "2026-12-03T01:48:23+00:00",
+    "size": 95383450,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-335-cc7ff63/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-335-cc7ff63/manifest.plist"
+  },
+  {
     "name": "1.0.1-334-f711c63",
     "version": "1.0.1",
     "build": "334",
@@ -42,16 +53,5 @@
     "size": 95379321,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-329-6cd505a/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-329-6cd505a/manifest.plist"
-  },
-  {
-    "name": "1.0.1-328-5472ab6",
-    "version": "1.0.1",
-    "build": "328",
-    "sha": "5472ab6",
-    "notes": "Regular build with flight contracts, booster career, Duo controls and independent landing-leg compression.",
-    "date": "2026-12-02T08:16:26+00:00",
-    "size": 95379281,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-328-5472ab6/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-328-5472ab6/manifest.plist"
   }
 ]
