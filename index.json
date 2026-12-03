@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-347-3b9ee57",
+    "version": "1.0.0",
+    "build": "347",
+    "sha": "3b9ee57",
+    "notes": "New players start on Cadet. A level already picked in the developer panel is kept.",
+    "date": "2026-12-03T07:58:21+00:00",
+    "size": 95397483,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-347-3b9ee57/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-347-3b9ee57/manifest.plist"
+  },
+  {
     "name": "1.0.1-345-e0db65f",
     "version": "1.0.1",
     "build": "345",
@@ -42,16 +53,5 @@
     "size": 95392650,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-341-1daee05/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-341-1daee05/manifest.plist"
-  },
-  {
-    "name": "1.0.1-340-2721d43",
-    "version": "1.0.1",
-    "build": "340",
-    "sha": "2721d43",
-    "notes": "Landing dust rolls over the standing booster a little after touchdown",
-    "date": "2026-12-03T03:20:25+00:00",
-    "size": 95390944,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-340-2721d43/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-340-2721d43/manifest.plist"
   }
 ]
