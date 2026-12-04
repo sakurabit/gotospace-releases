@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-358-e1d365b",
+    "version": "1.0.0",
+    "build": "358",
+    "sha": "e1d365b",
+    "notes": "iPad: title buttons, SKIP and the flight readout clear the window controls",
+    "date": "2026-12-04T12:52:57+00:00",
+    "size": 95431298,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-358-e1d365b/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-358-e1d365b/manifest.plist"
+  },
+  {
     "name": "1.0.0-356-7f0488f",
     "version": "1.0.0",
     "build": "356",
@@ -42,16 +53,5 @@
     "size": 95417378,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-350-0a24ec4/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-350-0a24ec4/manifest.plist"
-  },
-  {
-    "name": "1.0.0-349-6e5bd16",
-    "version": "1.0.0",
-    "build": "349",
-    "sha": "6e5bd16",
-    "notes": "Smoke steps down by itself on phones that drop frames at liftoff (remembered per phone). The level you pick in Mission Control now also applies to flights from the pad and stays.",
-    "date": "2026-12-03T10:01:17+00:00",
-    "size": 95403409,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-349-6e5bd16/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-349-6e5bd16/manifest.plist"
   }
 ]
