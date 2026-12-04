@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-355-c3e973f",
+    "version": "1.0.0",
+    "build": "355",
+    "sha": "c3e973f",
+    "notes": "Booster: white strip under the folded front leg stays clean of soot",
+    "date": "2026-12-04T01:56:16+00:00",
+    "size": 95427808,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-355-c3e973f/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-355-c3e973f/manifest.plist"
+  },
+  {
     "name": "1.0.0-354-7624705",
     "version": "1.0.0",
     "build": "354",
@@ -42,16 +53,5 @@
     "size": 95401864,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-348-34f659c/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-348-34f659c/manifest.plist"
-  },
-  {
-    "name": "1.0.0-347-3b9ee57",
-    "version": "1.0.0",
-    "build": "347",
-    "sha": "3b9ee57",
-    "notes": "New players start on Cadet. A level already picked in the developer panel is kept.",
-    "date": "2026-12-03T07:58:21+00:00",
-    "size": 95397483,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-347-3b9ee57/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-347-3b9ee57/manifest.plist"
   }
 ]
