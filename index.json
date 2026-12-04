@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-354-7624705",
+    "version": "1.0.0",
+    "build": "354",
+    "sha": "7624705",
+    "notes": "Clip: slow-motion chip now sits under the rocket",
+    "date": "2026-12-04T01:44:09+00:00",
+    "size": 95427298,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-354-7624705/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-354-7624705/manifest.plist"
+  },
+  {
     "name": "1.0.0-350-0a24ec4",
     "version": "1.0.0",
     "build": "350",
@@ -42,16 +53,5 @@
     "size": 95397483,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-347-3b9ee57/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-347-3b9ee57/manifest.plist"
-  },
-  {
-    "name": "1.0.1-345-e0db65f",
-    "version": "1.0.1",
-    "build": "345",
-    "sha": "e0db65f",
-    "notes": "Asks for an App Store rating after a landing (first landing, then at most every 5 landings and 30 days)",
-    "date": "2026-12-03T05:31:35+00:00",
-    "size": 95397620,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-345-e0db65f/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-345-e0db65f/manifest.plist"
   }
 ]
