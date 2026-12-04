@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-356-7f0488f",
+    "version": "1.0.0",
+    "build": "356",
+    "sha": "7f0488f",
+    "notes": "Rounded leg toes and white strip top; no cyan countdown on the timeline",
+    "date": "2026-12-04T03:25:16+00:00",
+    "size": 95427010,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-356-7f0488f/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-356-7f0488f/manifest.plist"
+  },
+  {
     "name": "1.0.0-355-c3e973f",
     "version": "1.0.0",
     "build": "355",
@@ -42,16 +53,5 @@
     "size": 95403409,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-349-6e5bd16/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-349-6e5bd16/manifest.plist"
-  },
-  {
-    "name": "1.0.0-348-34f659c",
-    "version": "1.0.0",
-    "build": "348",
-    "sha": "34f659c",
-    "notes": "Vibration button on the start page (next to Classic/Real) turns all haptics off. The crash card no longer hangs over the start page after you retry. Not now on the board card is easier to tap.",
-    "date": "2026-12-03T08:32:37+00:00",
-    "size": 95401864,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-348-34f659c/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-348-34f659c/manifest.plist"
   }
 ]
