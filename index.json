@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-368-0f9fef6",
+    "version": "1.0.0",
+    "build": "368",
+    "sha": "0f9fef6",
+    "notes": "iPad: sharper GPU budget (1.5x render scale) and frame/touch timing sent to the console",
+    "date": "2026-12-06T11:09:34+00:00",
+    "size": 96622917,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-368-0f9fef6/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-368-0f9fef6/manifest.plist"
+  },
+  {
     "name": "1.0.0-367-b1b2b6d",
     "version": "1.0.0",
     "build": "367",
@@ -42,16 +53,5 @@
     "size": 95427010,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-356-7f0488f/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-356-7f0488f/manifest.plist"
-  },
-  {
-    "name": "1.0.0-355-c3e973f",
-    "version": "1.0.0",
-    "build": "355",
-    "sha": "c3e973f",
-    "notes": "Booster: white strip under the folded front leg stays clean of soot",
-    "date": "2026-12-04T01:56:16+00:00",
-    "size": 95427808,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-355-c3e973f/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-355-c3e973f/manifest.plist"
   }
 ]
