@@ -11,7 +11,11 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
+<<<<<<<< HEAD:builds/1.0.0-373-2d846d5/manifest.plist
 					<string>https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-373-2d846d5/GoToSpace.ipa</string>
+========
+					<string>https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-374-479ce36/GoToSpace.ipa</string>
+>>>>>>>> c7370e4 (Publish build 479ce36):builds/1.0.0-374-479ce36/manifest.plist
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -23,7 +27,11 @@
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>
+<<<<<<<< HEAD:builds/1.0.0-373-2d846d5/manifest.plist
 				<string>Go To Space 1.0.0 (373)</string>
+========
+				<string>Go To Space 1.0.0 (374)</string>
+>>>>>>>> c7370e4 (Publish build 479ce36):builds/1.0.0-374-479ce36/manifest.plist
 			</dict>
 		</dict>
 	</array>

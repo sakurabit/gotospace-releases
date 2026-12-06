@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-374-479ce36",
+    "version": "1.0.0",
+    "build": "374",
+    "sha": "479ce36",
+    "notes": "Stars no longer draw faint grid lines/squares (iPad). Retry clears the result card at once.",
+    "date": "2026-12-06T15:31:21+00:00",
+    "size": 96716587,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-374-479ce36/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-374-479ce36/manifest.plist"
+  },
+  {
     "name": "1.0.0-373-2d846d5",
     "version": "1.0.0",
     "build": "373",
