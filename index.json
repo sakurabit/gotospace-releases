@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-365-0fbec4f",
+    "version": "1.0.0",
+    "build": "365",
+    "sha": "0fbec4f",
+    "notes": "Result card keeps its width; score counts up sooner; Share says Making video while the clip is cut",
+    "date": "2026-12-06T06:57:32+00:00",
+    "size": 96603235,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-365-0fbec4f/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-365-0fbec4f/manifest.plist"
+  },
+  {
     "name": "1.0.0-358-e1d365b",
     "version": "1.0.0",
     "build": "358",
@@ -42,16 +53,5 @@
     "size": 95427298,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-354-7624705/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-354-7624705/manifest.plist"
-  },
-  {
-    "name": "1.0.0-350-0a24ec4",
-    "version": "1.0.0",
-    "build": "350",
-    "sha": "0a24ec4",
-    "notes": "Missions flown from liftoff now have their own board (titled with the mission). Share is a gold button on the result card. The rocket now hides the dashed guide line.",
-    "date": "2026-12-03T10:41:51+00:00",
-    "size": 95417378,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-350-0a24ec4/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-350-0a24ec4/manifest.plist"
   }
 ]
