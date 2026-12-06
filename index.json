@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-367-b1b2b6d",
+    "version": "1.0.0",
+    "build": "367",
+    "sha": "b1b2b6d",
+    "notes": "Launch steam glows orange through more of the cloud, steady (no flicker)",
+    "date": "2026-12-06T10:34:08+00:00",
+    "size": 96603719,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-367-b1b2b6d/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-367-b1b2b6d/manifest.plist"
+  },
+  {
     "name": "1.0.0-365-0fbec4f",
     "version": "1.0.0",
     "build": "365",
@@ -42,16 +53,5 @@
     "size": 95427808,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-355-c3e973f/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-355-c3e973f/manifest.plist"
-  },
-  {
-    "name": "1.0.0-354-7624705",
-    "version": "1.0.0",
-    "build": "354",
-    "sha": "7624705",
-    "notes": "Clip: slow-motion chip now sits under the rocket",
-    "date": "2026-12-04T01:44:09+00:00",
-    "size": 95427298,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-354-7624705/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-354-7624705/manifest.plist"
   }
 ]
