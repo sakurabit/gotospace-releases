@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-370-98dae55",
+    "version": "1.0.0",
+    "build": "370",
+    "sha": "98dae55",
+    "notes": "Touches reach the game straight from UIKit: fixes late taps on iPad",
+    "date": "2026-12-06T13:36:57+00:00",
+    "size": 96662897,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-370-98dae55/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-370-98dae55/manifest.plist"
+  },
+  {
     "name": "1.0.0-369-9ecfa61",
     "version": "1.0.0",
     "build": "369",
@@ -42,16 +53,5 @@
     "size": 96603235,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-365-0fbec4f/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-365-0fbec4f/manifest.plist"
-  },
-  {
-    "name": "1.0.0-358-e1d365b",
-    "version": "1.0.0",
-    "build": "358",
-    "sha": "e1d365b",
-    "notes": "iPad: title buttons, SKIP and the flight readout clear the window controls",
-    "date": "2026-12-04T12:52:57+00:00",
-    "size": 95431298,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-358-e1d365b/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-358-e1d365b/manifest.plist"
   }
 ]
