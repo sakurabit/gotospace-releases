@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-373-2d846d5",
+    "version": "1.0.0",
+    "build": "373",
+    "sha": "2d846d5",
+    "notes": "Rocket explosions go further: the landing legs tear off and break apart, the engines split into their bells, and a crash on the pad throws debris up and out.",
+    "date": "2026-12-06T15:29:15+00:00",
+    "size": 96716645,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-373-2d846d5/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-373-2d846d5/manifest.plist"
+  },
+  {
     "name": "1.0.0-371-1d24033",
     "version": "1.0.0",
     "build": "371",
@@ -42,16 +53,5 @@
     "size": 96622917,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-368-0f9fef6/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-368-0f9fef6/manifest.plist"
-  },
-  {
-    "name": "1.0.0-367-b1b2b6d",
-    "version": "1.0.0",
-    "build": "367",
-    "sha": "b1b2b6d",
-    "notes": "Launch steam glows orange through more of the cloud, steady (no flicker)",
-    "date": "2026-12-06T10:34:08+00:00",
-    "size": 96603719,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-367-b1b2b6d/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-367-b1b2b6d/manifest.plist"
   }
 ]
