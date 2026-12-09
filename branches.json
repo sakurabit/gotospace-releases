@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "branch": "pad-vent",
+    "name": "pad-vent-59ec45172b",
+    "version": "1.0.0",
+    "build": "397",
+    "sha": "e107d58ffdef0b6d295cd194a772a1e42ab5f534",
+    "size": 96840879,
+    "notes": "Pad venting: every 7-14 s the rocket lets off a short burst of vapour to the side, with a soft hiss (audible once the sounds have started, after the first LAUNCH).",
+    "date": "2026-12-09T01:59:56+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/2ab0af5cc4180b213b275eb2789e1ec342e4f581/channels/pad-vent-59ec45172b/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/pad-vent-59ec45172b/manifest.plist"
+  }
+]
