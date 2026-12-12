@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-404-745ba26",
+    "version": "1.0.0",
+    "build": "404",
+    "sha": "745ba26",
+    "notes": "A leg that gives way now bursts its strut: the foot stays on the deck and the booster falls over onto the leg before it blows up.",
+    "date": "2026-12-12T11:19:49+00:00",
+    "size": 96897407,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-404-745ba26/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-404-745ba26/manifest.plist"
+  },
+  {
     "name": "1.0.0-374-479ce36",
     "version": "1.0.0",
     "build": "374",
@@ -42,27 +53,5 @@
     "size": 96662897,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-370-98dae55/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-370-98dae55/manifest.plist"
-  },
-  {
-    "name": "1.0.0-369-9ecfa61",
-    "version": "1.0.0",
-    "build": "369",
-    "sha": "9ecfa61",
-    "notes": "The rocket breakup is rebuilt: the rocket itself tears into burning shards that keep breaking apart as they fall, smoking all the way down.",
-    "date": "2026-12-06T11:26:23+00:00",
-    "size": 96658588,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-369-9ecfa61/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-369-9ecfa61/manifest.plist"
-  },
-  {
-    "name": "1.0.0-368-0f9fef6",
-    "version": "1.0.0",
-    "build": "368",
-    "sha": "0f9fef6",
-    "notes": "iPad: sharper GPU budget (1.5x render scale) and frame/touch timing sent to the console",
-    "date": "2026-12-06T11:09:34+00:00",
-    "size": 96622917,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-368-0f9fef6/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-368-0f9fef6/manifest.plist"
   }
 ]
