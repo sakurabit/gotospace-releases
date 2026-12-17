@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "406",
-    "sha": "9ceb16c2d52abd342fde01dd4d0517183cf47d88",
-    "size": 97775479,
-    "notes": "Launch audio test: reduced camera shutter noise, trimmed 7 seconds from the start, and paused synthesized engine and wind. No new landing recording yet.",
-    "date": "2026-12-17T10:00:11+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/bb65e4c0e836cd189a37f5d0be183fc1c1d3dfb0/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "408",
+    "sha": "e1d4c848600f1bf8a7cae575fa6ee44121aa0718",
+    "size": 100761107,
+    "notes": "Go To Space now shows its correct name in the rating prompt. Includes the shorter, cleaned launch recording and a recorded landing burn that follows thrust and winds down at touchdown.",
+    "date": "2026-12-17T10:18:13+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/694cf09a88bc5bdc6b8ae34b0c6932ae1bdde009/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
