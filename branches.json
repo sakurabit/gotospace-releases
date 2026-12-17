@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "410",
-    "sha": "b4bbafdda989f684b3126a1dae5953d10d4a9ca8",
-    "size": 100747601,
-    "notes": "Move to a new launch site after every successful landing. Choose previous sites in Free-flight sites. Retired approach-only missions and removed landing fireworks.",
-    "date": "2026-12-17T11:51:37+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/8c0d8a0851b858ed2e8d0fc8f9c2fc6bf469f1ef/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "412",
+    "sha": "285f3157334bfc635c7257279b844fe6d36c2dc6",
+    "size": 100752754,
+    "notes": "Follow the current flight on a green holographic arc. The red marker starts at seven o’clock and the view turns counterclockwise to bring the landing pad forward.",
+    "date": "2026-12-17T17:36:12+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/ff573f240293ef61706269e17a89fd9b2531c04d/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
