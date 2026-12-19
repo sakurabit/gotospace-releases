@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "424",
-    "sha": "7a15d7beabe631fa4360f1a1e6175c3181b7b117",
-    "size": 100773569,
-    "notes": "Small wisps roll toward the viewer over the crest of the rising steam wall. The ground flow and the size of the billows stay the same.",
-    "date": "2026-12-19T15:03:26+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/6a3d15482b64e807359dfb5a61fe7066fc8524d0/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "425",
+    "sha": "2ed7bba3dc3bdcd274fcc7e9ee1c5fd3e6a3a2e6",
+    "size": 100774874,
+    "notes": "Launch steam fans diagonally upward from the exhaust impact while a low sheet hugs the pad. The crest rolls toward the viewer and spills over the steam below.",
+    "date": "2026-12-19T15:17:04+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/392de52e5006f9fe643dd74bf226c35f351d86f2/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
