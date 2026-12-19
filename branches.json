@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "419",
-    "sha": "1c997f40d02d99c39bca94da16bc8f34c0ecffcd",
-    "size": 100757051,
-    "notes": "Four water jets start before ignition. Rolling steam walls rise around the booster as yellow fire spreads across the pad. The original synthesized engine rumble is back during the reentry burn.",
-    "date": "2026-12-19T13:50:21+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/220b25c044b9731d3ca7cfffc1cfe83b52c6ee2d/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "420",
+    "sha": "33c4c48f610bbc7d9e57d8a36de5bebb9fefe883",
+    "size": 100771682,
+    "notes": "Launch steam now billows and rolls forward in 3D, with sunlit crests, deeper shadows beneath the cloud and a smoother flame at the center of the pad.",
+    "date": "2026-12-19T14:27:53+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/feb5e300763e4b11e13304d58685e2b5bdfdc1bf/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
