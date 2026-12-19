@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "414",
-    "sha": "af62f35ca11a9fddca109616c027c54dc132d4f6",
-    "size": 100751185,
-    "notes": "Restored the two warning blasts when you tap LAUNCH, including when starting from a later flight stage. Reentry wind and recordings are unchanged.",
-    "date": "2026-12-19T06:49:37+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/15a825587685b6626aba502427e9bfeaf809b90b/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "415",
+    "sha": "5456f30bb8242a968337b2a009c45b9005b36ded",
+    "size": 100748549,
+    "notes": "The flight map is smaller and sits higher, with a level arc. Removed the distance line under FUEL. The rocket now breaks apart if you miss stage separation, cap opening or payload release.",
+    "date": "2026-12-19T07:16:26+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/94acab7a5462c47ac4f1f91b21f3d3a34c252531/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
