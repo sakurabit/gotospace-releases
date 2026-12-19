@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "418",
-    "sha": "83e45be96ef91f618ce2d66fc942208a770cbeb8",
-    "size": 100748919,
-    "notes": "Fixed stretched scenery at Grand Teton and other launch and landing sites. Panorama edges now preserve terrain detail across phone and tablet screens.",
-    "date": "2026-12-19T13:36:35+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/0c00580472985c7d9ed21a5a407de5b96cb131df/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "419",
+    "sha": "1c997f40d02d99c39bca94da16bc8f34c0ecffcd",
+    "size": 100757051,
+    "notes": "Four water jets start before ignition. Rolling steam walls rise around the booster as yellow fire spreads across the pad. The original synthesized engine rumble is back during the reentry burn.",
+    "date": "2026-12-19T13:50:21+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/220b25c044b9731d3ca7cfffc1cfe83b52c6ee2d/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
