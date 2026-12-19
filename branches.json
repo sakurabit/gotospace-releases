@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "417",
-    "sha": "e5ab6ef214bc4a742b1781b08ccc44e57169ff4b",
-    "size": 100749306,
-    "notes": "Flight instruments sit higher, and the rotating hologram moves a little left on the closed iPhone Duo to clear the camera. The map turns 90° clockwise from liftoff to touchdown.",
-    "date": "2026-12-19T12:53:29+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/cfb966e1fbfaa4d0c3f63b36387b9954fa6ad9f7/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "418",
+    "sha": "83e45be96ef91f618ce2d66fc942208a770cbeb8",
+    "size": 100748919,
+    "notes": "Fixed stretched scenery at Grand Teton and other launch and landing sites. Panorama edges now preserve terrain detail across phone and tablet screens.",
+    "date": "2026-12-19T13:36:35+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/0c00580472985c7d9ed21a5a407de5b96cb131df/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
