@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "416",
-    "sha": "ddb815d810777e6e9289b962d899f109d42e0822",
-    "size": 100748807,
-    "notes": "The hologram rotates 90° clockwise over the flight. The launch pad starts closest to you, the arc faces you at midflight, and the landing pad comes forward for touchdown.",
-    "date": "2026-12-19T12:48:21+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/deee27d749ba498f5dd9958fbef530a4a307a13f/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "417",
+    "sha": "e5ab6ef214bc4a742b1781b08ccc44e57169ff4b",
+    "size": 100749306,
+    "notes": "Flight instruments sit higher, and the rotating hologram moves a little left on the closed iPhone Duo to clear the camera. The map turns 90° clockwise from liftoff to touchdown.",
+    "date": "2026-12-19T12:53:29+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/cfb966e1fbfaa4d0c3f63b36387b9954fa6ad9f7/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
