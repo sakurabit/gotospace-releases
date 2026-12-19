@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "422",
-    "sha": "90bcb51bb4dd4b7d833387e3104cfc1230bd6d63",
-    "size": 100772825,
-    "notes": "Launch steam now sweeps out along the ground before curling up into a continuous wall. Translucent mist softens the edges as the cloud stretches and folds.",
-    "date": "2026-12-19T14:48:48+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/aa7d28299e1639cf13aadc884aeeca8628f71717/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "423",
+    "sha": "d74791cd9f8b87fdf304444164a27b892353ac4e",
+    "size": 100772919,
+    "notes": "Launch steam has finer detail and deeper shading in its folds. The cloud still sweeps along the ground and rolls up into a continuous wall as in build 422.",
+    "date": "2026-12-19T14:55:01+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/947e43ed1f4e95989d19c52b3d81ebd258ba0be5/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
