@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "415",
-    "sha": "5456f30bb8242a968337b2a009c45b9005b36ded",
-    "size": 100748549,
-    "notes": "The flight map is smaller and sits higher, with a level arc. Removed the distance line under FUEL. The rocket now breaks apart if you miss stage separation, cap opening or payload release.",
-    "date": "2026-12-19T07:16:26+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/94acab7a5462c47ac4f1f91b21f3d3a34c252531/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "416",
+    "sha": "ddb815d810777e6e9289b962d899f109d42e0822",
+    "size": 100748807,
+    "notes": "The hologram rotates 90° clockwise over the flight. The launch pad starts closest to you, the arc faces you at midflight, and the landing pad comes forward for touchdown.",
+    "date": "2026-12-19T12:48:21+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/deee27d749ba498f5dd9958fbef530a4a307a13f/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
