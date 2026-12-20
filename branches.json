@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "428",
-    "sha": "dec086fa42c016ab55a62caed72cdf8279a14836",
-    "size": 100776336,
-    "notes": "The crane now lowers the booster onto its side for transport on land and at sea. Fixed the blue gap below the pad after recovery.",
-    "date": "2026-12-20T04:29:25+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/1551f9f3663ea95c09078d0bc6c379be2b46fc06/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "429",
+    "sha": "96b8b62a9bc7c8d2c862d2dfe93adde9383f2d18",
+    "size": 100776404,
+    "notes": "The flight hologram now sits lower, in line with the instruments and clear of the Duo cover camera.",
+    "date": "2026-12-20T05:09:26+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/d4474fdc4722c419a122d4c313a21863d15080ab/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
