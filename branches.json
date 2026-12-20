@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "427",
-    "sha": "cf5cb116d0eeb12a8ac187d5746a0857429af51e",
-    "size": 100775096,
-    "notes": "The full crash headline now wraps above the booster note on narrow screens and with larger text.",
-    "date": "2026-12-20T00:38:29+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/563c26fe613a340b6f6f683207c4cad0d5924ca2/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "428",
+    "sha": "dec086fa42c016ab55a62caed72cdf8279a14836",
+    "size": 100776336,
+    "notes": "The crane now lowers the booster onto its side for transport on land and at sea. Fixed the blue gap below the pad after recovery.",
+    "date": "2026-12-20T04:29:25+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/1551f9f3663ea95c09078d0bc6c379be2b46fc06/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {
