@@ -3,12 +3,12 @@
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
-    "build": "429",
-    "sha": "96b8b62a9bc7c8d2c862d2dfe93adde9383f2d18",
-    "size": 100776404,
-    "notes": "The flight hologram now sits lower, in line with the instruments and clear of the Duo cover camera.",
-    "date": "2026-12-20T05:09:26+00:00",
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/d4474fdc4722c419a122d4c313a21863d15080ab/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
+    "build": "430",
+    "sha": "4cada9e987cee7156050b09f111d0382a733a738",
+    "size": 100776642,
+    "notes": "On standard iPhones, the flight hologram now starts below the phase title beside ALT. The Duo layout stays the same.",
+    "date": "2026-12-20T08:11:32+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/c8f7e557b78f969c327e6c54cb328e200ee3510a/channels/launch-audio-0b714bdefa/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/launch-audio-0b714bdefa/manifest.plist"
   },
   {

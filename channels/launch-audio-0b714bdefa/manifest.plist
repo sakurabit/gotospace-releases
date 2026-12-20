@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/sakurabit/gotospace-releases/d4474fdc4722c419a122d4c313a21863d15080ab/channels/launch-audio-0b714bdefa/GoToSpace.ipa</string>
+					<string>https://raw.githubusercontent.com/sakurabit/gotospace-releases/c8f7e557b78f969c327e6c54cb328e200ee3510a/channels/launch-audio-0b714bdefa/GoToSpace.ipa</string>
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -19,7 +19,7 @@
 				<key>bundle-identifier</key>
 				<string>com.sakurabit.gotospace.launch-audio-0b714bdefa</string>
 				<key>bundle-version</key>
-				<string>429</string>
+				<string>430</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>
