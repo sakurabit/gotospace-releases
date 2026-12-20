@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.0-430-ea48906",
+    "version": "1.0.0",
+    "build": "430",
+    "sha": "ea48906",
+    "notes": "Pad fire hidden in the steam, deluge behind the clouds, flight hologram flickers on",
+    "date": "2026-12-20T13:27:41+00:00",
+    "size": 100774271,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-430-ea48906/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-430-ea48906/manifest.plist"
+  },
+  {
     "name": "1.0.0-404-745ba26",
     "version": "1.0.0",
     "build": "404",
@@ -42,16 +53,5 @@
     "size": 96663560,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-371-1d24033/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-371-1d24033/manifest.plist"
-  },
-  {
-    "name": "1.0.0-370-98dae55",
-    "version": "1.0.0",
-    "build": "370",
-    "sha": "98dae55",
-    "notes": "Touches reach the game straight from UIKit: fixes late taps on iPad",
-    "date": "2026-12-06T13:36:57+00:00",
-    "size": 96662897,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-370-98dae55/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-370-98dae55/manifest.plist"
   }
 ]
