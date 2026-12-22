@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-433-285313f",
+    "version": "1.0.1",
+    "build": "433",
+    "sha": "285313f",
+    "notes": "New launch towers in both styles. Watch the engines ignite, the hold-down clamps release and steam roll toward you from three outlets.",
+    "date": "2026-12-22T06:39:36+00:00",
+    "size": 100796092,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-433-285313f/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-433-285313f/manifest.plist"
+  },
+  {
     "name": "1.0.0-430-ea48906",
     "version": "1.0.0",
     "build": "430",
@@ -42,16 +53,5 @@
     "size": 96716645,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-373-2d846d5/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-373-2d846d5/manifest.plist"
-  },
-  {
-    "name": "1.0.0-371-1d24033",
-    "version": "1.0.0",
-    "build": "371",
-    "sha": "1d24033",
-    "notes": "Steering responds at once near the screen edges on iPad",
-    "date": "2026-12-06T13:40:40+00:00",
-    "size": 96663560,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-371-1d24033/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-371-1d24033/manifest.plist"
   }
 ]
