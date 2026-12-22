@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>assets</key>
+			<array>
+				<dict>
+					<key>kind</key>
+					<string>software-package</string>
+					<key>url</key>
+					<string>https://raw.githubusercontent.com/sakurabit/gotospace-releases/6a2c6b1f08810af4943109c2dfc4625ec1a7cd0a/channels/landing-steam-early-a4b4430d0b/GoToSpace.ipa</string>
+				</dict>
+			</array>
+			<key>metadata</key>
+			<dict>
+				<key>bundle-identifier</key>
+				<string>com.sakurabit.gotospace.landing-steam-early-a4b4430d0b</string>
+				<key>bundle-version</key>
+				<string>436</string>
+				<key>kind</key>
+				<string>software</string>
+				<key>title</key>
+				<string>Go To Space</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

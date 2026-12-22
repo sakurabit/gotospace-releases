@@ -1,5 +1,17 @@
 [
   {
+    "branch": "landing-steam-early",
+    "name": "landing-steam-early-a4b4430d0b",
+    "version": "1.0.1",
+    "build": "436",
+    "sha": "66802a909acb29e9e7c8da93ce267810e352b1a7",
+    "size": 100796777,
+    "notes": "The launch cloud keeps rising instead of freezing, and it is thicker. On landing, a big steam cloud is already at the pad before the rocket gets close.",
+    "date": "2026-12-22T15:38:08+00:00",
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/6a2c6b1f08810af4943109c2dfc4625ec1a7cd0a/channels/landing-steam-early-a4b4430d0b/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/channels/landing-steam-early-a4b4430d0b/manifest.plist"
+  },
+  {
     "branch": "launch-audio",
     "name": "launch-audio-0b714bdefa",
     "version": "1.0.0",
