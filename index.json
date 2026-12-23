@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-439-e76a75b",
+    "version": "1.0.2",
+    "build": "439",
+    "sha": "e76a75b",
+    "notes": "The first flight now teaches holding: the rocket stays tipped until you hold it back up, a ring fills while you hold, and the arrows turn red the longer it waits. On iPhone Duo, the start page settles in the right place after you close the phone.",
+    "date": "2026-12-23T04:18:38+00:00",
+    "size": 102262092,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-439-e76a75b/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-439-e76a75b/manifest.plist"
+  },
+  {
     "name": "1.0.1-438-50ecd6e",
     "version": "1.0.1",
     "build": "438",
@@ -42,16 +53,5 @@
     "size": 96897407,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-404-745ba26/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-404-745ba26/manifest.plist"
-  },
-  {
-    "name": "1.0.0-374-479ce36",
-    "version": "1.0.0",
-    "build": "374",
-    "sha": "479ce36",
-    "notes": "Stars no longer draw faint grid lines/squares (iPad). Retry clears the result card at once.",
-    "date": "2026-12-06T15:31:21+00:00",
-    "size": 96716587,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-374-479ce36/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-374-479ce36/manifest.plist"
   }
 ]
