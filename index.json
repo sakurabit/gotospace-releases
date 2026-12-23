@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-441-08fe114",
+    "version": "1.0.2",
+    "build": "441",
+    "sha": "08fe114",
+    "notes": "Crash screen shows one short tip. Milestones and your highest point appear as a gold badge that stays for a few seconds. A thick cloud layer nearly hides the rocket around 2 km. The land drops out of view before Earth's curve appears.",
+    "date": "2026-12-23T07:10:10+00:00",
+    "size": 102276622,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-441-08fe114/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-441-08fe114/manifest.plist"
+  },
+  {
     "name": "1.0.2-440-b75abb8",
     "version": "1.0.2",
     "build": "440",
@@ -42,16 +53,5 @@
     "size": 100796092,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-433-285313f/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-433-285313f/manifest.plist"
-  },
-  {
-    "name": "1.0.0-430-ea48906",
-    "version": "1.0.0",
-    "build": "430",
-    "sha": "ea48906",
-    "notes": "Pad fire hidden in the steam, deluge behind the clouds, flight hologram flickers on",
-    "date": "2026-12-20T13:27:41+00:00",
-    "size": 100774271,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-430-ea48906/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-430-ea48906/manifest.plist"
   }
 ]
