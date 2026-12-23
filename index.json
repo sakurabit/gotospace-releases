@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-440-b75abb8",
+    "version": "1.0.2",
+    "build": "440",
+    "sha": "b75abb8",
+    "notes": "The launch cloud is bigger and keeps rising as the rocket leaves the pad. On landing, steam starts to rise from the pad while the booster is still high.",
+    "date": "2026-12-23T05:06:18+00:00",
+    "size": 102262003,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-440-b75abb8/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-440-b75abb8/manifest.plist"
+  },
+  {
     "name": "1.0.2-439-e76a75b",
     "version": "1.0.2",
     "build": "439",
@@ -42,16 +53,5 @@
     "size": 100774271,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-430-ea48906/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-430-ea48906/manifest.plist"
-  },
-  {
-    "name": "1.0.0-404-745ba26",
-    "version": "1.0.0",
-    "build": "404",
-    "sha": "745ba26",
-    "notes": "A leg that gives way now bursts its strut: the foot stays on the deck and the booster falls over onto the leg before it blows up.",
-    "date": "2026-12-12T11:19:49+00:00",
-    "size": 96897407,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-404-745ba26/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-404-745ba26/manifest.plist"
   }
 ]
