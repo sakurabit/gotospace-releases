@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.1-438-50ecd6e",
+    "version": "1.0.1",
+    "build": "438",
+    "sha": "50ecd6e",
+    "notes": "Lighting the landing engine is now a timing game: tap in the green for a perfect light. Too early costs points, too late is an emergency burn, and missing it loses the booster. Also new: milestones on the way to your first landing, a crash card that shows when you could still have saved the flight, and a button to retry the landing.",
+    "date": "2026-12-23T02:37:21+00:00",
+    "size": 102253655,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-438-50ecd6e/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-438-50ecd6e/manifest.plist"
+  },
+  {
     "name": "1.0.1-433-285313f",
     "version": "1.0.1",
     "build": "433",
@@ -42,16 +53,5 @@
     "size": 96716587,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-374-479ce36/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-374-479ce36/manifest.plist"
-  },
-  {
-    "name": "1.0.0-373-2d846d5",
-    "version": "1.0.0",
-    "build": "373",
-    "sha": "2d846d5",
-    "notes": "Rocket explosions go further: the landing legs tear off and break apart, the engines split into their bells, and a crash on the pad throws debris up and out.",
-    "date": "2026-12-06T15:29:15+00:00",
-    "size": 96716645,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-373-2d846d5/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.0-373-2d846d5/manifest.plist"
   }
 ]
