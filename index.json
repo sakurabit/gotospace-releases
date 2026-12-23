@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-442-65c3509",
+    "version": "1.0.2",
+    "build": "442",
+    "sha": "65c3509",
+    "notes": "Milestones are trophies now, and three of them open a rocket paint: red at 5 km, blue at stage separation, gold at the first landing. Choose a paint in Mission Control, My Booster. SEPARATE locks while the rocket points away from the guide.",
+    "date": "2026-12-23T16:29:17+00:00",
+    "size": 102298363,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-442-65c3509/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-442-65c3509/manifest.plist"
+  },
+  {
     "name": "1.0.2-441-08fe114",
     "version": "1.0.2",
     "build": "441",
@@ -42,16 +53,5 @@
     "size": 102253655,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-438-50ecd6e/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-438-50ecd6e/manifest.plist"
-  },
-  {
-    "name": "1.0.1-433-285313f",
-    "version": "1.0.1",
-    "build": "433",
-    "sha": "285313f",
-    "notes": "New launch towers in both styles. Watch the engines ignite, the hold-down clamps release and steam roll toward you from three outlets.",
-    "date": "2026-12-22T06:39:36+00:00",
-    "size": 100796092,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-433-285313f/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-433-285313f/manifest.plist"
   }
 ]
