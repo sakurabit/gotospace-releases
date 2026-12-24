@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-450-3efaeec",
+    "version": "1.0.2",
+    "build": "450",
+    "sha": "3efaeec",
+    "notes": "The clouds no longer flicker as the rocket flies through them.",
+    "date": "2026-12-24T06:07:51+00:00",
+    "size": 102321962,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-450-3efaeec/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-450-3efaeec/manifest.plist"
+  },
+  {
     "name": "1.0.2-449-77f29d9",
     "version": "1.0.2",
     "build": "449",
@@ -42,16 +53,5 @@
     "size": 102295528,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-446-be0837d/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-446-be0837d/manifest.plist"
-  },
-  {
-    "name": "1.0.2-445-d3fc25d",
-    "version": "1.0.2",
-    "build": "445",
-    "sha": "d3fc25d",
-    "notes": "The random goals are gone from the countdown and the score card.",
-    "date": "2026-12-24T02:24:26+00:00",
-    "size": 102295724,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-445-d3fc25d/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-445-d3fc25d/manifest.plist"
   }
 ]
