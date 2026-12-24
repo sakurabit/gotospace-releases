@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-448-3bce41d",
+    "version": "1.0.2",
+    "build": "448",
+    "sha": "3bce41d",
+    "notes": "The rocket bursts out of the clouds and shoves plumes to both sides. After a landing you see the place's name and flag, and a posted score folds away so you can watch the crane.",
+    "date": "2026-12-24T05:01:30+00:00",
+    "size": 102320490,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-448-3bce41d/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-448-3bce41d/manifest.plist"
+  },
+  {
     "name": "1.0.2-447-d23f401",
     "version": "1.0.2",
     "build": "447",
@@ -42,16 +53,5 @@
     "size": 102299546,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-444-fd43d5a/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-444-fd43d5a/manifest.plist"
-  },
-  {
-    "name": "1.0.2-442-65c3509",
-    "version": "1.0.2",
-    "build": "442",
-    "sha": "65c3509",
-    "notes": "Milestones are trophies now, and three of them open a rocket paint: red at 5 km, blue at stage separation, gold at the first landing. Choose a paint in Mission Control, My Booster. SEPARATE locks while the rocket points away from the guide.",
-    "date": "2026-12-23T16:29:17+00:00",
-    "size": 102298363,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-442-65c3509/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-442-65c3509/manifest.plist"
   }
 ]
