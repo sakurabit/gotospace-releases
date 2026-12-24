@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-452-0c4d875",
+    "version": "1.0.2",
+    "build": "452",
+    "sha": "0c4d875",
+    "notes": "20 more payloads, rarity tiers and an album of 43 cards to collect. The crew walkway and service road at the pad are now clear of the exhaust trench.",
+    "date": "2026-12-24T10:36:56+00:00",
+    "size": 101316770,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-452-0c4d875/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-452-0c4d875/manifest.plist"
+  },
+  {
     "name": "1.0.2-451-39af962",
     "version": "1.0.2",
     "build": "451",
@@ -42,16 +53,5 @@
     "size": 102320490,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-448-3bce41d/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-448-3bce41d/manifest.plist"
-  },
-  {
-    "name": "1.0.2-447-d23f401",
-    "version": "1.0.2",
-    "build": "447",
-    "sha": "d23f401",
-    "notes": "Clouds now cover the whole rocket, not just its flame: its outline no longer stays on top of them.",
-    "date": "2026-12-24T04:47:29+00:00",
-    "size": 102295637,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-447-d23f401/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-447-d23f401/manifest.plist"
   }
 ]
