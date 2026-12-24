@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-446-be0837d",
+    "version": "1.0.2",
+    "build": "446",
+    "sha": "be0837d",
+    "notes": "The launch pad's openings slant upward, so the flame and steam leave at an angle and climb straight on, clear of the rocket.",
+    "date": "2026-12-24T03:19:26+00:00",
+    "size": 102295528,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-446-be0837d/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-446-be0837d/manifest.plist"
+  },
+  {
     "name": "1.0.2-445-d3fc25d",
     "version": "1.0.2",
     "build": "445",
@@ -42,16 +53,5 @@
     "size": 102276622,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-441-08fe114/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-441-08fe114/manifest.plist"
-  },
-  {
-    "name": "1.0.2-440-b75abb8",
-    "version": "1.0.2",
-    "build": "440",
-    "sha": "b75abb8",
-    "notes": "The launch cloud is bigger and keeps rising as the rocket leaves the pad. On landing, steam starts to rise from the pad while the booster is still high.",
-    "date": "2026-12-23T05:06:18+00:00",
-    "size": 102262003,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-440-b75abb8/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-440-b75abb8/manifest.plist"
   }
 ]
