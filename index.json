@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-453-b1e8982",
+    "version": "1.0.2",
+    "build": "453",
+    "sha": "b1e8982",
+    "notes": "New: My flights this week, under the weekly board. Every score you posted this week with its day and time, and your best one marked.",
+    "date": "2026-12-24T15:45:27+00:00",
+    "size": 101320925,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-453-b1e8982/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-453-b1e8982/manifest.plist"
+  },
+  {
     "name": "1.0.2-452-0c4d875",
     "version": "1.0.2",
     "build": "452",
@@ -42,16 +53,5 @@
     "size": 102322196,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-449-77f29d9/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-449-77f29d9/manifest.plist"
-  },
-  {
-    "name": "1.0.2-448-3bce41d",
-    "version": "1.0.2",
-    "build": "448",
-    "sha": "3bce41d",
-    "notes": "The rocket bursts out of the clouds and shoves plumes to both sides. After a landing you see the place's name and flag, and a posted score folds away so you can watch the crane.",
-    "date": "2026-12-24T05:01:30+00:00",
-    "size": 102320490,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-448-3bce41d/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-448-3bce41d/manifest.plist"
   }
 ]
