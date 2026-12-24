@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-451-39af962",
+    "version": "1.0.2",
+    "build": "451",
+    "sha": "39af962",
+    "notes": "20 new payloads with their own animations, and 20 real places instead of the generic ones.",
+    "date": "2026-12-24T06:34:48+00:00",
+    "size": 101252877,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-451-39af962/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-451-39af962/manifest.plist"
+  },
+  {
     "name": "1.0.2-450-3efaeec",
     "version": "1.0.2",
     "build": "450",
@@ -42,16 +53,5 @@
     "size": 102295637,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-447-d23f401/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-447-d23f401/manifest.plist"
-  },
-  {
-    "name": "1.0.2-446-be0837d",
-    "version": "1.0.2",
-    "build": "446",
-    "sha": "be0837d",
-    "notes": "The launch pad's openings slant upward, so the flame and steam leave at an angle and climb straight on, clear of the rocket.",
-    "date": "2026-12-24T03:19:26+00:00",
-    "size": 102295528,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-446-be0837d/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-446-be0837d/manifest.plist"
   }
 ]
