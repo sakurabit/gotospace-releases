@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-444-fd43d5a",
+    "version": "1.0.2",
+    "build": "444",
+    "sha": "fd43d5a",
+    "notes": "The rocket keeps climbing after engine cut, so the stages separate on the way up. The flight map follows the rocket's real height. On Cadet and Pilot the landing pad stays in reach after late taps. Flights are about 30 seconds longer.",
+    "date": "2026-12-24T00:06:02+00:00",
+    "size": 102299546,
+    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-444-fd43d5a/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-444-fd43d5a/manifest.plist"
+  },
+  {
     "name": "1.0.2-442-65c3509",
     "version": "1.0.2",
     "build": "442",
@@ -42,16 +53,5 @@
     "size": 102262092,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-439-e76a75b/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-439-e76a75b/manifest.plist"
-  },
-  {
-    "name": "1.0.1-438-50ecd6e",
-    "version": "1.0.1",
-    "build": "438",
-    "sha": "50ecd6e",
-    "notes": "Lighting the landing engine is now a timing game: tap in the green for a perfect light. Too early costs points, too late is an emergency burn, and missing it loses the booster. Also new: milestones on the way to your first landing, a crash card that shows when you could still have saved the flight, and a button to retry the landing.",
-    "date": "2026-12-23T02:37:21+00:00",
-    "size": 102253655,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-438-50ecd6e/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.1-438-50ecd6e/manifest.plist"
   }
 ]
