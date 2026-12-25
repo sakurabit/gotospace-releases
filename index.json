@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-461-dff2bcd",
+    "version": "1.0.2",
+    "build": "461",
+    "sha": "dff2bcd",
+    "notes": "The upper stage has its own window with its own button: IGNITION, OPEN CAP and RELEASE. After IGNITION, flipping the rocket is a step of its own, with a curved arrow.",
+    "date": "2026-12-25T15:58:35+00:00",
+    "size": 102724766,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-461-dff2bcd/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-461-dff2bcd/manifest.plist"
+  },
+  {
     "name": "1.0.2-459-08f902e",
     "version": "1.0.2",
     "build": "459",
@@ -42,16 +53,5 @@
     "size": 101320930,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-454-708e04c/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-454-708e04c/manifest.plist"
-  },
-  {
-    "name": "1.0.2-453-b1e8982",
-    "version": "1.0.2",
-    "build": "453",
-    "sha": "b1e8982",
-    "notes": "New: My flights this week, under the weekly board. Every score you posted this week with its day and time, and your best one marked.",
-    "date": "2026-12-24T15:45:27+00:00",
-    "size": 101320925,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-453-b1e8982/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-453-b1e8982/manifest.plist"
   }
 ]
