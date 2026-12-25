@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-455-f8a41fb",
+    "version": "1.0.2",
+    "build": "455",
+    "sha": "f8a41fb",
+    "notes": "New: ads between flights and Go To Space Pro. This build shows only Google's test ads. Packs and the challenge editor now open by landings or with Pro.",
+    "date": "2026-12-25T02:54:47+00:00",
+    "size": 102702004,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-455-f8a41fb/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-455-f8a41fb/manifest.plist"
+  },
+  {
     "name": "1.0.2-454-708e04c",
     "version": "1.0.2",
     "build": "454",
@@ -42,16 +53,5 @@
     "size": 101252877,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-451-39af962/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-451-39af962/manifest.plist"
-  },
-  {
-    "name": "1.0.2-450-3efaeec",
-    "version": "1.0.2",
-    "build": "450",
-    "sha": "3efaeec",
-    "notes": "The clouds no longer flicker as the rocket flies through them.",
-    "date": "2026-12-24T06:07:51+00:00",
-    "size": 102321962,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-450-3efaeec/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-450-3efaeec/manifest.plist"
   }
 ]
