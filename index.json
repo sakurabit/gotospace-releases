@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-454-708e04c",
+    "version": "1.0.2",
+    "build": "454",
+    "sha": "708e04c",
+    "notes": "Same game as 453, with My flights this week under the weekly board. The download now comes from a new place, which allows bigger builds.",
+    "date": "2026-12-25T02:39:03+00:00",
+    "size": 101320930,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-454-708e04c/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-454-708e04c/manifest.plist"
+  },
+  {
     "name": "1.0.2-453-b1e8982",
     "version": "1.0.2",
     "build": "453",
@@ -42,16 +53,5 @@
     "size": 102321962,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-450-3efaeec/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-450-3efaeec/manifest.plist"
-  },
-  {
-    "name": "1.0.2-449-77f29d9",
-    "version": "1.0.2",
-    "build": "449",
-    "sha": "77f29d9",
-    "notes": "After a landing the country shows under the place's name, and in the United States the state too.",
-    "date": "2026-12-24T05:10:13+00:00",
-    "size": 102322196,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-449-77f29d9/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-449-77f29d9/manifest.plist"
   }
 ]
