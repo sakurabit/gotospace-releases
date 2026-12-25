@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-457-237080b",
+    "version": "1.0.2",
+    "build": "457",
+    "sha": "237080b",
+    "notes": "Separation in two steps: a ring of gas, the second stage drifts and shows in the small window at once, then tap IGNITION. Hydraulic recovery cradle on land and at sea. Separation paint is now yellow. LAUNCH stays clear of the crew.",
+    "date": "2026-12-25T05:31:12+00:00",
+    "size": 102710619,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-457-237080b/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-457-237080b/manifest.plist"
+  },
+  {
     "name": "1.0.2-455-f8a41fb",
     "version": "1.0.2",
     "build": "455",
@@ -42,16 +53,5 @@
     "size": 101316770,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-452-0c4d875/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-452-0c4d875/manifest.plist"
-  },
-  {
-    "name": "1.0.2-451-39af962",
-    "version": "1.0.2",
-    "build": "451",
-    "sha": "39af962",
-    "notes": "20 new payloads with their own animations, and 20 real places instead of the generic ones.",
-    "date": "2026-12-24T06:34:48+00:00",
-    "size": 101252877,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-451-39af962/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-451-39af962/manifest.plist"
   }
 ]
