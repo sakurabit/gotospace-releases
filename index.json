@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.2-459-08f902e",
+    "version": "1.0.2",
+    "build": "459",
+    "sha": "08f902e",
+    "notes": "The tower now stands beside the trench on a shared deck, with a lower launch table around the engines. Everything from 457 is in: two-step separation with IGNITION, hydraulic recovery on land and at sea, yellow paint.",
+    "date": "2026-12-25T05:47:19+00:00",
+    "size": 102713705,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-459-08f902e/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-459-08f902e/manifest.plist"
+  },
+  {
     "name": "1.0.2-457-237080b",
     "version": "1.0.2",
     "build": "457",
@@ -42,16 +53,5 @@
     "size": 101320925,
     "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-453-b1e8982/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-453-b1e8982/manifest.plist"
-  },
-  {
-    "name": "1.0.2-452-0c4d875",
-    "version": "1.0.2",
-    "build": "452",
-    "sha": "0c4d875",
-    "notes": "20 more payloads, rarity tiers and an album of 43 cards to collect. The crew walkway and service road at the pad are now clear of the exhaust trench.",
-    "date": "2026-12-24T10:36:56+00:00",
-    "size": 101316770,
-    "ipa": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-452-0c4d875/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-452-0c4d875/manifest.plist"
   }
 ]
