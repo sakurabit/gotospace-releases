@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-468-a65a2d7",
+    "version": "1.0.4",
+    "build": "468",
+    "sha": "a65a2d7",
+    "notes": "Better horizons: no more grey blocks beside the city sites. Manhattan now stands across the harbour from the Statue of Liberty and moves at its own pace as you come down, the Eiffel Tower stands in Paris, and the white sky inside the Brandenburg Gate is gone.",
+    "date": "2026-12-26T13:33:59+00:00",
+    "size": 103552599,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-468-a65a2d7/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-468-a65a2d7/manifest.plist"
+  },
+  {
     "name": "1.0.4-466-9e192d3",
     "version": "1.0.4",
     "build": "466",
@@ -42,16 +53,5 @@
     "size": 102724766,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-461-dff2bcd/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-461-dff2bcd/manifest.plist"
-  },
-  {
-    "name": "1.0.2-459-08f902e",
-    "version": "1.0.2",
-    "build": "459",
-    "sha": "08f902e",
-    "notes": "The tower now stands beside the trench on a shared deck, with a lower launch table around the engines. Everything from 457 is in: two-step separation with IGNITION, hydraulic recovery on land and at sea, yellow paint.",
-    "date": "2026-12-25T05:47:19+00:00",
-    "size": 102713705,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-459-08f902e/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-459-08f902e/manifest.plist"
   }
 ]
