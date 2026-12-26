@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.3-462-47edab5",
+    "version": "1.0.3",
+    "build": "462",
+    "sha": "47edab5",
+    "notes": "The rocket moves beside the upper stage window, so the whole flip arrow shows. FLIP THE ROCKET is plain text, and IGNITION, OPEN CAP and RELEASE look like real buttons inside the window.",
+    "date": "2026-12-26T01:31:58+00:00",
+    "size": 102736891,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.3-462-47edab5/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.3-462-47edab5/manifest.plist"
+  },
+  {
     "name": "1.0.2-461-dff2bcd",
     "version": "1.0.2",
     "build": "461",
@@ -42,16 +53,5 @@
     "size": 102702004,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-455-f8a41fb/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-455-f8a41fb/manifest.plist"
-  },
-  {
-    "name": "1.0.2-454-708e04c",
-    "version": "1.0.2",
-    "build": "454",
-    "sha": "708e04c",
-    "notes": "Same game as 453, with My flights this week under the weekly board. The download now comes from a new place, which allows bigger builds.",
-    "date": "2026-12-25T02:39:03+00:00",
-    "size": 101320930,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-454-708e04c/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-454-708e04c/manifest.plist"
   }
 ]
