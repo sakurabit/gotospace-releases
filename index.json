@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-469-f7250e4",
+    "version": "1.0.4",
+    "build": "469",
+    "sha": "f7250e4",
+    "notes": "A new rocket paint is explained on the pad: a small button beside the rocket says which paint it is and what won it, and opens the paints. It shows once. Includes the new city horizons of 468.",
+    "date": "2026-12-26T13:53:26+00:00",
+    "size": 103563729,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-469-f7250e4/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-469-f7250e4/manifest.plist"
+  },
+  {
     "name": "1.0.4-468-a65a2d7",
     "version": "1.0.4",
     "build": "468",
@@ -42,16 +53,5 @@
     "size": 102736891,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.3-462-47edab5/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.3-462-47edab5/manifest.plist"
-  },
-  {
-    "name": "1.0.2-461-dff2bcd",
-    "version": "1.0.2",
-    "build": "461",
-    "sha": "dff2bcd",
-    "notes": "The upper stage has its own window with its own button: IGNITION, OPEN CAP and RELEASE. After IGNITION, flipping the rocket is a step of its own, with a curved arrow.",
-    "date": "2026-12-25T15:58:35+00:00",
-    "size": 102724766,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-461-dff2bcd/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-461-dff2bcd/manifest.plist"
   }
 ]
