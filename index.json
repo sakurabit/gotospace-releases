@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-464-6cceb95",
+    "version": "1.0.4",
+    "build": "464",
+    "sha": "6cceb95",
+    "notes": "The big one: new explosions, re-entry fire, clouds and sounds. Retry a lost climb, and after a crash one tap launches again. Easier Cadet climb. Eight trophies open eight new paints. Progress is kept in iCloud, and Game Center has 17 achievements (Mission Control, Options).",
+    "date": "2026-12-26T07:08:44+00:00",
+    "size": 103028816,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-464-6cceb95/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-464-6cceb95/manifest.plist"
+  },
+  {
     "name": "1.0.3-462-47edab5",
     "version": "1.0.3",
     "build": "462",
@@ -42,16 +53,5 @@
     "size": 102710619,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-457-237080b/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-457-237080b/manifest.plist"
-  },
-  {
-    "name": "1.0.2-455-f8a41fb",
-    "version": "1.0.2",
-    "build": "455",
-    "sha": "f8a41fb",
-    "notes": "New: ads between flights and Go To Space Pro. This build shows only Google's test ads. Packs and the challenge editor now open by landings or with Pro.",
-    "date": "2026-12-25T02:54:47+00:00",
-    "size": 102702004,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-455-f8a41fb/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-455-f8a41fb/manifest.plist"
   }
 ]
