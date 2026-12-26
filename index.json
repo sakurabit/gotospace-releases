@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-466-9e192d3",
+    "version": "1.0.4",
+    "build": "466",
+    "sha": "9e192d3",
+    "notes": "The result card is balanced: all buttons line up in one column. Retry is the main button with the start page beside it, Post has its pencil beside it, and Tap to launch again is centred below.",
+    "date": "2026-12-26T07:58:54+00:00",
+    "size": 103033694,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-466-9e192d3/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-466-9e192d3/manifest.plist"
+  },
+  {
     "name": "1.0.4-464-6cceb95",
     "version": "1.0.4",
     "build": "464",
@@ -42,16 +53,5 @@
     "size": 102713705,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-459-08f902e/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-459-08f902e/manifest.plist"
-  },
-  {
-    "name": "1.0.2-457-237080b",
-    "version": "1.0.2",
-    "build": "457",
-    "sha": "237080b",
-    "notes": "Separation in two steps: a ring of gas, the second stage drifts and shows in the small window at once, then tap IGNITION. Hydraulic recovery cradle on land and at sea. Separation paint is now yellow. LAUNCH stays clear of the crew.",
-    "date": "2026-12-25T05:31:12+00:00",
-    "size": 102710619,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.2-457-237080b/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.2-457-237080b/manifest.plist"
   }
 ]
