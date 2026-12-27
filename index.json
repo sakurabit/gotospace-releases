@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-472-5726a6a",
+    "version": "1.0.4",
+    "build": "472",
+    "sha": "5726a6a",
+    "notes": "The result card opens up and plays the clip of your flight as soon as it is ready, after a landing or a crash. Share goes straight to the share sheet; tap the clip to see it full size. Starting a new flight stops the video being made.",
+    "date": "2026-12-27T05:20:10+00:00",
+    "size": 103589107,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-472-5726a6a/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-472-5726a6a/manifest.plist"
+  },
+  {
     "name": "1.0.4-470-91d45b1",
     "version": "1.0.4",
     "build": "470",
@@ -42,16 +53,5 @@
     "size": 103033694,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-466-9e192d3/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-466-9e192d3/manifest.plist"
-  },
-  {
-    "name": "1.0.4-464-6cceb95",
-    "version": "1.0.4",
-    "build": "464",
-    "sha": "6cceb95",
-    "notes": "The big one: new explosions, re-entry fire, clouds and sounds. Retry a lost climb, and after a crash one tap launches again. Easier Cadet climb. Eight trophies open eight new paints. Progress is kept in iCloud, and Game Center has 17 achievements (Mission Control, Options).",
-    "date": "2026-12-26T07:08:44+00:00",
-    "size": 103028816,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-464-6cceb95/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-464-6cceb95/manifest.plist"
   }
 ]
