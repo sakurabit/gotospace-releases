@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-474-7f42265",
+    "version": "1.0.4",
+    "build": "474",
+    "sha": "7f42265",
+    "notes": "The alarm at LAUNCH is gone: two soft bells sound instead. The countdown is spoken over the radio, three, two, one, with the numbers on the screen.",
+    "date": "2026-12-27T14:38:00+00:00",
+    "size": 103595502,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-474-7f42265/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-474-7f42265/manifest.plist"
+  },
+  {
     "name": "1.0.4-472-5726a6a",
     "version": "1.0.4",
     "build": "472",
@@ -42,16 +53,5 @@
     "size": 103552599,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-468-a65a2d7/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-468-a65a2d7/manifest.plist"
-  },
-  {
-    "name": "1.0.4-466-9e192d3",
-    "version": "1.0.4",
-    "build": "466",
-    "sha": "9e192d3",
-    "notes": "The result card is balanced: all buttons line up in one column. Retry is the main button with the start page beside it, Post has its pencil beside it, and Tap to launch again is centred below.",
-    "date": "2026-12-26T07:58:54+00:00",
-    "size": 103033694,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-466-9e192d3/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-466-9e192d3/manifest.plist"
   }
 ]
