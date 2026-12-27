@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-470-91d45b1",
+    "version": "1.0.4",
+    "build": "470",
+    "sha": "91d45b1",
+    "notes": "Scores post by themselves once you have signed the board; change the name or stop posting at the bottom of the board. Share is now a big gold button on every result card, with the board beside it.",
+    "date": "2026-12-27T04:59:00+00:00",
+    "size": 103576347,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-470-91d45b1/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-470-91d45b1/manifest.plist"
+  },
+  {
     "name": "1.0.4-469-f7250e4",
     "version": "1.0.4",
     "build": "469",
@@ -42,16 +53,5 @@
     "size": 103028816,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-464-6cceb95/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-464-6cceb95/manifest.plist"
-  },
-  {
-    "name": "1.0.3-462-47edab5",
-    "version": "1.0.3",
-    "build": "462",
-    "sha": "47edab5",
-    "notes": "The rocket moves beside the upper stage window, so the whole flip arrow shows. FLIP THE ROCKET is plain text, and IGNITION, OPEN CAP and RELEASE look like real buttons inside the window.",
-    "date": "2026-12-26T01:31:58+00:00",
-    "size": 102736891,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.3-462-47edab5/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.3-462-47edab5/manifest.plist"
   }
 ]
