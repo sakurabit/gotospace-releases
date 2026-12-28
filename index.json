@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-480-1ff6b86",
+    "version": "1.0.4",
+    "build": "480",
+    "sha": "1ff6b86",
+    "notes": "The spoken three, two, one: if the phone's first voice stays silent the game now tries another, and the words are kept ready for the next flights. Please listen for the count after LAUNCH.",
+    "date": "2026-12-28T08:28:09+00:00",
+    "size": 103602116,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-480-1ff6b86/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-480-1ff6b86/manifest.plist"
+  },
+  {
     "name": "1.0.4-478-4fd2ca3",
     "version": "1.0.4",
     "build": "478",
@@ -42,16 +53,5 @@
     "size": 103589107,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-472-5726a6a/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-472-5726a6a/manifest.plist"
-  },
-  {
-    "name": "1.0.4-470-91d45b1",
-    "version": "1.0.4",
-    "build": "470",
-    "sha": "91d45b1",
-    "notes": "Scores post by themselves once you have signed the board; change the name or stop posting at the bottom of the board. Share is now a big gold button on every result card, with the board beside it.",
-    "date": "2026-12-27T04:59:00+00:00",
-    "size": 103576347,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-470-91d45b1/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-470-91d45b1/manifest.plist"
   }
 ]
