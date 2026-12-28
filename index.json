@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-482-1ca142b",
+    "version": "1.0.4",
+    "build": "482",
+    "sha": "1ca142b",
+    "notes": "The spoken three, two, one on iOS 27.3: the phone finished speaking without the signal the game waited for, so nothing was played. Please listen for the count after LAUNCH.",
+    "date": "2026-12-28T08:49:41+00:00",
+    "size": 103604045,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-482-1ca142b/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-482-1ca142b/manifest.plist"
+  },
+  {
     "name": "1.0.4-480-1ff6b86",
     "version": "1.0.4",
     "build": "480",
@@ -42,16 +53,5 @@
     "size": 103595502,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-474-7f42265/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-474-7f42265/manifest.plist"
-  },
-  {
-    "name": "1.0.4-472-5726a6a",
-    "version": "1.0.4",
-    "build": "472",
-    "sha": "5726a6a",
-    "notes": "The result card opens up and plays the clip of your flight as soon as it is ready, after a landing or a crash. Share goes straight to the share sheet; tap the clip to see it full size. Starting a new flight stops the video being made.",
-    "date": "2026-12-27T05:20:10+00:00",
-    "size": 103589107,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-472-5726a6a/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-472-5726a6a/manifest.plist"
   }
 ]
