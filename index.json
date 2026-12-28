@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-478-4fd2ca3",
+    "version": "1.0.4",
+    "build": "478",
+    "sha": "4fd2ca3",
+    "notes": "No more slow motion at landings and crashes, in the flight or in the shared video. Also: Sharing a flight clip or card now also offers apps that take only a video or picture, which were hidden before. Look for TikTok. The score and link still go along to Messages, Mail, WhatsApp and Telegram.",
+    "date": "2026-12-28T07:09:13+00:00",
+    "size": 103596006,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-478-4fd2ca3/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-478-4fd2ca3/manifest.plist"
+  },
+  {
     "name": "1.0.4-476-2484689",
     "version": "1.0.4",
     "build": "476",
@@ -42,16 +53,5 @@
     "size": 103576347,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-470-91d45b1/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-470-91d45b1/manifest.plist"
-  },
-  {
-    "name": "1.0.4-469-f7250e4",
-    "version": "1.0.4",
-    "build": "469",
-    "sha": "f7250e4",
-    "notes": "A new rocket paint is explained on the pad: a small button beside the rocket says which paint it is and what won it, and opens the paints. It shows once. Includes the new city horizons of 468.",
-    "date": "2026-12-26T13:53:26+00:00",
-    "size": 103563729,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-469-f7250e4/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-469-f7250e4/manifest.plist"
   }
 ]
