@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-476-2484689",
+    "version": "1.0.4",
+    "build": "476",
+    "sha": "2484689",
+    "notes": "Sharing a flight clip or card now also offers apps that take only a video or picture, which were hidden before. Look for TikTok. The score and link still go along to Messages, Mail, WhatsApp and Telegram.",
+    "date": "2026-12-28T06:55:45+00:00",
+    "size": 103600505,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-476-2484689/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-476-2484689/manifest.plist"
+  },
+  {
     "name": "1.0.4-474-7f42265",
     "version": "1.0.4",
     "build": "474",
@@ -42,16 +53,5 @@
     "size": 103563729,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-469-f7250e4/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-469-f7250e4/manifest.plist"
-  },
-  {
-    "name": "1.0.4-468-a65a2d7",
-    "version": "1.0.4",
-    "build": "468",
-    "sha": "a65a2d7",
-    "notes": "Better horizons: no more grey blocks beside the city sites. Manhattan now stands across the harbour from the Statue of Liberty and moves at its own pace as you come down, the Eiffel Tower stands in Paris, and the white sky inside the Brandenburg Gate is gone.",
-    "date": "2026-12-26T13:33:59+00:00",
-    "size": 103552599,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-468-a65a2d7/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-468-a65a2d7/manifest.plist"
   }
 ]
