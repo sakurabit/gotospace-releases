@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-484-1729d30",
+    "version": "1.0.4",
+    "build": "484",
+    "sha": "1729d30",
+    "notes": "The shared clip now has the sounds of the flight: the crash, the burns, the landing. An ad that gets stuck or has no network no longer leaves a black screen.",
+    "date": "2026-12-28T16:44:27+00:00",
+    "size": 103615837,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-484-1729d30/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-484-1729d30/manifest.plist"
+  },
+  {
     "name": "1.0.4-482-1ca142b",
     "version": "1.0.4",
     "build": "482",
@@ -42,16 +53,5 @@
     "size": 103600505,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-476-2484689/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-476-2484689/manifest.plist"
-  },
-  {
-    "name": "1.0.4-474-7f42265",
-    "version": "1.0.4",
-    "build": "474",
-    "sha": "7f42265",
-    "notes": "The alarm at LAUNCH is gone: two soft bells sound instead. The countdown is spoken over the radio, three, two, one, with the numbers on the screen.",
-    "date": "2026-12-27T14:38:00+00:00",
-    "size": 103595502,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-474-7f42265/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-474-7f42265/manifest.plist"
   }
 ]
