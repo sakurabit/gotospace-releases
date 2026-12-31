@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-501-2e40b8a",
+    "version": "1.0.4",
+    "build": "501",
+    "sha": "2e40b8a",
+    "notes": "Gusts are felt: each one turns the rocket a few degrees, with a soft shove in the hand. The streaks only show where the wind pushes.",
+    "date": "2026-12-31T17:47:22+00:00",
+    "size": 103623809,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-501-2e40b8a/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-501-2e40b8a/manifest.plist"
+  },
+  {
     "name": "1.0.4-499-74d26f0",
     "version": "1.0.4",
     "build": "499",
@@ -42,16 +53,5 @@
     "size": 103615072,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-494-4f62408/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-494-4f62408/manifest.plist"
-  },
-  {
-    "name": "1.0.4-492-a7bae95",
-    "version": "1.0.4",
-    "build": "492",
-    "sha": "a7bae95",
-    "notes": "Retry the climb: the flight now goes on to the landing instead of ending, and says all along that its score is not saved.",
-    "date": "2026-12-31T09:57:41+00:00",
-    "size": 103611743,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-492-a7bae95/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-492-a7bae95/manifest.plist"
   }
 ]

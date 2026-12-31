@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-492-a7bae95/GoToSpace.ipa</string>
+					<string>https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-501-2e40b8a/GoToSpace.ipa</string>
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -23,7 +23,7 @@
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>
-				<string>Go To Space 1.0.4 (492)</string>
+				<string>Go To Space 1.0.4 (501)</string>
 			</dict>
 		</dict>
 	</array>
