@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-490-bec1068",
+    "version": "1.0.4",
+    "build": "490",
+    "sha": "bec1068",
+    "notes": "Shared clip: the launch is heard only at the launch, it opens with the whole 3, 2, 1, and shows different moments of each flight. A softer sound at touchdown.",
+    "date": "2026-12-31T08:53:27+00:00",
+    "size": 103611793,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-490-bec1068/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-490-bec1068/manifest.plist"
+  },
+  {
     "name": "1.0.4-488-9ac6e73",
     "version": "1.0.4",
     "build": "488",
@@ -42,16 +53,5 @@
     "size": 103604045,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-482-1ca142b/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-482-1ca142b/manifest.plist"
-  },
-  {
-    "name": "1.0.4-480-1ff6b86",
-    "version": "1.0.4",
-    "build": "480",
-    "sha": "1ff6b86",
-    "notes": "The spoken three, two, one: if the phone's first voice stays silent the game now tries another, and the words are kept ready for the next flights. Please listen for the count after LAUNCH.",
-    "date": "2026-12-28T08:28:09+00:00",
-    "size": 103602116,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-480-1ff6b86/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-480-1ff6b86/manifest.plist"
   }
 ]
