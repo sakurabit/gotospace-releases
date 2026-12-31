@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-488-9ac6e73",
+    "version": "1.0.4",
+    "build": "488",
+    "sha": "9ac6e73",
+    "notes": "The booster no longer drags cloud plumes out of the clouds on the way down.",
+    "date": "2026-12-31T07:22:56+00:00",
+    "size": 103603968,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-488-9ac6e73/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-488-9ac6e73/manifest.plist"
+  },
+  {
     "name": "1.0.4-486-aa7507c",
     "version": "1.0.4",
     "build": "486",
@@ -42,16 +53,5 @@
     "size": 103602116,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-480-1ff6b86/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-480-1ff6b86/manifest.plist"
-  },
-  {
-    "name": "1.0.4-478-4fd2ca3",
-    "version": "1.0.4",
-    "build": "478",
-    "sha": "4fd2ca3",
-    "notes": "No more slow motion at landings and crashes, in the flight or in the shared video. Also: Sharing a flight clip or card now also offers apps that take only a video or picture, which were hidden before. Look for TikTok. The score and link still go along to Messages, Mail, WhatsApp and Telegram.",
-    "date": "2026-12-28T07:09:13+00:00",
-    "size": 103596006,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-478-4fd2ca3/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-478-4fd2ca3/manifest.plist"
   }
 ]
