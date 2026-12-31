@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-486-aa7507c",
+    "version": "1.0.4",
+    "build": "486",
+    "sha": "aa7507c",
+    "notes": "One layer of clouds, so the fall feels as fast as it is. One vapor cone at the speed of sound. High up, the flame and its trail are one piece. No more cloud plumes on the climb.",
+    "date": "2026-12-31T07:01:11+00:00",
+    "size": 103606365,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-486-aa7507c/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-486-aa7507c/manifest.plist"
+  },
+  {
     "name": "1.0.4-484-1729d30",
     "version": "1.0.4",
     "build": "484",
@@ -42,16 +53,5 @@
     "size": 103596006,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-478-4fd2ca3/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-478-4fd2ca3/manifest.plist"
-  },
-  {
-    "name": "1.0.4-476-2484689",
-    "version": "1.0.4",
-    "build": "476",
-    "sha": "2484689",
-    "notes": "Sharing a flight clip or card now also offers apps that take only a video or picture, which were hidden before. Look for TikTok. The score and link still go along to Messages, Mail, WhatsApp and Telegram.",
-    "date": "2026-12-28T06:55:45+00:00",
-    "size": 103600505,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-476-2484689/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-476-2484689/manifest.plist"
   }
 ]
