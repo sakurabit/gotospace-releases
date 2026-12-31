@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-494-4f62408",
+    "version": "1.0.4",
+    "build": "494",
+    "sha": "4f62408",
+    "notes": "Shared video: the route no longer covers the rocket (iPhone Duo). Retry: a message says it is not scored, with Do not show again, instead of a line all through the flight.",
+    "date": "2026-12-31T11:32:55+00:00",
+    "size": 103615072,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-494-4f62408/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-494-4f62408/manifest.plist"
+  },
+  {
     "name": "1.0.4-492-a7bae95",
     "version": "1.0.4",
     "build": "492",
@@ -42,16 +53,5 @@
     "size": 103606365,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-486-aa7507c/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-486-aa7507c/manifest.plist"
-  },
-  {
-    "name": "1.0.4-484-1729d30",
-    "version": "1.0.4",
-    "build": "484",
-    "sha": "1729d30",
-    "notes": "The shared clip now has the sounds of the flight: the crash, the burns, the landing. An ad that gets stuck or has no network no longer leaves a black screen.",
-    "date": "2026-12-28T16:44:27+00:00",
-    "size": 103615837,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-484-1729d30/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-484-1729d30/manifest.plist"
   }
 ]
