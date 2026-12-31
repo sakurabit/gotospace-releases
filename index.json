@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-499-74d26f0",
+    "version": "1.0.4",
+    "build": "499",
+    "sha": "74d26f0",
+    "notes": "Ignition: the fire in the trench starts in the middle, then the sides. The light on the ground grows with the engines instead of popping in.",
+    "date": "2026-12-31T17:11:17+00:00",
+    "size": 103623137,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-499-74d26f0/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-499-74d26f0/manifest.plist"
+  },
+  {
     "name": "1.0.4-497-8e7f3ee",
     "version": "1.0.4",
     "build": "497",
@@ -42,16 +53,5 @@
     "size": 103611743,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-492-a7bae95/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-492-a7bae95/manifest.plist"
-  },
-  {
-    "name": "1.0.4-490-bec1068",
-    "version": "1.0.4",
-    "build": "490",
-    "sha": "bec1068",
-    "notes": "Shared clip: the launch is heard only at the launch, it opens with the whole 3, 2, 1, and shows different moments of each flight. A softer sound at touchdown.",
-    "date": "2026-12-31T08:53:27+00:00",
-    "size": 103611793,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-490-bec1068/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-490-bec1068/manifest.plist"
   }
 ]
