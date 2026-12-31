@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-496-406fec7",
+    "version": "1.0.4",
+    "build": "496",
+    "sha": "406fec7",
+    "notes": "Practice button on the start page, next to LAUNCH. After six early losses in a row the game offers practice.",
+    "date": "2026-12-31T13:53:02+00:00",
+    "size": 103622169,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-496-406fec7/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-496-406fec7/manifest.plist"
+  },
+  {
     "name": "1.0.4-494-4f62408",
     "version": "1.0.4",
     "build": "494",
@@ -42,16 +53,5 @@
     "size": 103603968,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-488-9ac6e73/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-488-9ac6e73/manifest.plist"
-  },
-  {
-    "name": "1.0.4-486-aa7507c",
-    "version": "1.0.4",
-    "build": "486",
-    "sha": "aa7507c",
-    "notes": "One layer of clouds, so the fall feels as fast as it is. One vapor cone at the speed of sound. High up, the flame and its trail are one piece. No more cloud plumes on the climb.",
-    "date": "2026-12-31T07:01:11+00:00",
-    "size": 103606365,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-486-aa7507c/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-486-aa7507c/manifest.plist"
   }
 ]
