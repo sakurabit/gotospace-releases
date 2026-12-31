@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-497-8e7f3ee",
+    "version": "1.0.4",
+    "build": "497",
+    "sha": "8e7f3ee",
+    "notes": "Gentle wind gusts in free flights after your first landing, drawn as streaks of air. Scores post as usual.",
+    "date": "2026-12-31T14:55:55+00:00",
+    "size": 103622974,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-497-8e7f3ee/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-497-8e7f3ee/manifest.plist"
+  },
+  {
     "name": "1.0.4-496-406fec7",
     "version": "1.0.4",
     "build": "496",
@@ -42,16 +53,5 @@
     "size": 103611793,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-490-bec1068/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-490-bec1068/manifest.plist"
-  },
-  {
-    "name": "1.0.4-488-9ac6e73",
-    "version": "1.0.4",
-    "build": "488",
-    "sha": "9ac6e73",
-    "notes": "The booster no longer drags cloud plumes out of the clouds on the way down.",
-    "date": "2026-12-31T07:22:56+00:00",
-    "size": 103603968,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-488-9ac6e73/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-488-9ac6e73/manifest.plist"
   }
 ]
