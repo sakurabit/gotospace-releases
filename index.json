@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-492-a7bae95",
+    "version": "1.0.4",
+    "build": "492",
+    "sha": "a7bae95",
+    "notes": "Retry the climb: the flight now goes on to the landing instead of ending, and says all along that its score is not saved.",
+    "date": "2026-12-31T09:57:41+00:00",
+    "size": 103611743,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-492-a7bae95/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-492-a7bae95/manifest.plist"
+  },
+  {
     "name": "1.0.4-490-bec1068",
     "version": "1.0.4",
     "build": "490",
@@ -42,16 +53,5 @@
     "size": 103615837,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-484-1729d30/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-484-1729d30/manifest.plist"
-  },
-  {
-    "name": "1.0.4-482-1ca142b",
-    "version": "1.0.4",
-    "build": "482",
-    "sha": "1ca142b",
-    "notes": "The spoken three, two, one on iOS 27.3: the phone finished speaking without the signal the game waited for, so nothing was played. Please listen for the count after LAUNCH.",
-    "date": "2026-12-28T08:49:41+00:00",
-    "size": 103604045,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-482-1ca142b/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-482-1ca142b/manifest.plist"
   }
 ]
