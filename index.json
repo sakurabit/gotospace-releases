@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-505-b36ee74",
+    "version": "1.0.4",
+    "build": "505",
+    "sha": "b36ee74",
+    "notes": "Ads fit an open Duo and a turned iPad. The background no longer slides sideways as the camera pulls back before the countdown.",
+    "date": "2027-01-01T04:47:23+00:00",
+    "size": 103627094,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-505-b36ee74/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-505-b36ee74/manifest.plist"
+  },
+  {
     "name": "1.0.4-503-0f6bb89",
     "version": "1.0.4",
     "build": "503",
@@ -42,16 +53,5 @@
     "size": 103622974,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-497-8e7f3ee/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-497-8e7f3ee/manifest.plist"
-  },
-  {
-    "name": "1.0.4-496-406fec7",
-    "version": "1.0.4",
-    "build": "496",
-    "sha": "406fec7",
-    "notes": "Practice button on the start page, next to LAUNCH. After six early losses in a row the game offers practice.",
-    "date": "2026-12-31T13:53:02+00:00",
-    "size": 103622169,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-496-406fec7/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-496-406fec7/manifest.plist"
   }
 ]
