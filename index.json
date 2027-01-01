@@ -1,5 +1,16 @@
 [
   {
+    "name": "1.0.4-503-0f6bb89",
+    "version": "1.0.4",
+    "build": "503",
+    "sha": "0f6bb89",
+    "notes": "Closing an ad no longer starts the next flight: the start page waits for LAUNCH.",
+    "date": "2027-01-01T02:02:06+00:00",
+    "size": 103623945,
+    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-503-0f6bb89/GoToSpace.ipa",
+    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-503-0f6bb89/manifest.plist"
+  },
+  {
     "name": "1.0.4-501-2e40b8a",
     "version": "1.0.4",
     "build": "501",
@@ -42,16 +53,5 @@
     "size": 103622169,
     "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-496-406fec7/GoToSpace.ipa",
     "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-496-406fec7/manifest.plist"
-  },
-  {
-    "name": "1.0.4-494-4f62408",
-    "version": "1.0.4",
-    "build": "494",
-    "sha": "4f62408",
-    "notes": "Shared video: the route no longer covers the rocket (iPhone Duo). Retry: a message says it is not scored, with Do not show again, instead of a line all through the flight.",
-    "date": "2026-12-31T11:32:55+00:00",
-    "size": 103615072,
-    "ipa": "https://github.com/sakurabit/gotospace-releases/releases/download/1.0.4-494-4f62408/GoToSpace.ipa",
-    "manifest": "https://raw.githubusercontent.com/sakurabit/gotospace-releases/main/builds/1.0.4-494-4f62408/manifest.plist"
   }
 ]
